@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pierre_Feuille_Ciseaux/Pierre_Feuille_Ciseaux.vcxproj" Id="81a78b3b-291f-42b8-b635-a378adf875ff" />
+</Solution>
